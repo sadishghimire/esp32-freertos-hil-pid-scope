@@ -1,0 +1,9 @@
+# Build artifacts & temporary editor files
+*.bin
+*.elf
+*.map
+*.o
+*.d
+.vscode/
+.DS_Store
+Thumbs.db
